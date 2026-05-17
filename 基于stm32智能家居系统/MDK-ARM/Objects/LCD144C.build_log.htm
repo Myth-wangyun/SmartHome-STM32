@@ -1,0 +1,290 @@
+<html>
+<body>
+<pre>
+<h1>礦ision Build Log</h1>
+<h2>Tool Versions:</h2>
+IDE-Version: μVision V5.25.2.0
+Copyright (C) 2018 ARM Ltd and ARM Germany GmbH. All rights reserved.
+License Information: 1 8617303033302, 1, LIC=FYKYW-QNWHD-LQ70Q-NT0XB-LQ26U-L104H
+ 
+Tool Versions:
+Toolchain:       MDK-ARM Plus  Version: 5.25.2.0
+Toolchain Path:  C:\Keil_v5\ARM\ARMCC\Bin
+C Compiler:      Armcc.exe V5.06 update 6 (build 750)
+Assembler:       Armasm.exe V5.06 update 6 (build 750)
+Linker/Locator:  ArmLink.exe V5.06 update 6 (build 750)
+Library Manager: ArmAr.exe V5.06 update 6 (build 750)
+Hex Converter:   FromElf.exe V5.06 update 6 (build 750)
+CPU DLL:         SARMCM3.DLL V5.25.2.0
+Dialog DLL:      DCM.DLL V1.17.1.0
+Target DLL:      STLink\ST-LINKIII-KEIL_SWO.dll V3.0.1.0
+Dialog DLL:      TCM.DLL V1.35.1.0
+ 
+<h2>Project:</h2>
+E:\闲鱼\基于stm32智能家居设计_G2\基于stm32智能家居系统\MDK-ARM\LCD144.uvprojx
+Project File Date:  03/08/2025
+
+<h2>Output:</h2>
+*** Using Compiler 'V5.06 update 6 (build 750)', folder: 'C:\Keil_v5\ARM\ARMCC\Bin'
+Rebuild target 'STM32F4x1'
+assembling startup_stm32f411xe.s...
+compiling system_stm32f4xx.c...
+compiling gpio.c...
+..\Middlewares\delay\delay.h(9): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\Middlewares\key\key.h(37): warning:  #1295-D: Deprecated declaration BOMA_Init - give arg types
+  void BOMA_Init();
+..\Middlewares\gpio\gpio.c: 2 warnings, 0 errors
+compiling stm32f4xx_it.c...
+..\Middlewares\delay\delay.h(9): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\Middlewares\key\key.h(37): warning:  #1295-D: Deprecated declaration BOMA_Init - give arg types
+  void BOMA_Init();
+..\Core\Src\stm32f4xx_it.c: 2 warnings, 0 errors
+compiling usart.c...
+compiling main.c...
+..\Middlewares\delay\delay.h(9): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\Middlewares\key\key.h(37): warning:  #1295-D: Deprecated declaration BOMA_Init - give arg types
+  void BOMA_Init();
+..\Middlewares\led\led.h(17): warning:  #1295-D: Deprecated declaration LED_init - give arg types
+  void LED_init();
+..\Middlewares\led\led.h(18): warning:  #1295-D: Deprecated declaration blinkLED - give arg types
+  void blinkLED();
+..\Middlewares\led\led.h(19): warning:  #1295-D: Deprecated declaration FAN_init - give arg types
+  void FAN_init();
+..\Middlewares\beep\beep.h(19): warning:  #1295-D: Deprecated declaration BEEP_init - give arg types
+  void BEEP_init();
+..\Middlewares\BH1750\i2c_bh1750.h(37): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\Middlewares\dht11\dht11.h(36): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\Core\Src\main.c(44): warning:  #1295-D: Deprecated declaration ESP8266_init - give arg types
+  void ESP8266_init();
+..\Core\Src\main.c(45): warning:  #1295-D: Deprecated declaration publish_tip - give arg types
+  void publish_tip();//上传数据函数
+..\Core\Src\main.c(46): warning:  #1295-D: Deprecated declaration subscribe_tip - give arg types
+  void subscribe_tip();
+..\Core\Src\main.c(232): warning:  #167-D: argument of type "char *" is incompatible with parameter of type "u8 *"
+  		Draw_Font16B(32,10,BLACK,lcdBuf);
+..\Core\Src\main.c(234): warning:  #167-D: argument of type "char *" is incompatible with parameter of type "u8 *"
+  		Draw_Font16B(0,30,BLACK,lcdBuf);
+..\Core\Src\main.c(236): warning:  #167-D: argument of type "char *" is incompatible with parameter of type "u8 *"
+  		Draw_Font16B(0,50,BLACK,lcdBuf);
+..\Core\Src\main.c(238): warning:  #167-D: argument of type "char *" is incompatible with parameter of type "u8 *"
+  		Draw_Font16B(0,70,BLACK,lcdBuf);
+..\Core\Src\main.c(240): warning:  #167-D: argument of type "char *" is incompatible with parameter of type "u8 *"
+  		Draw_Font16B(0,90,BLACK,lcdBuf);
+..\Core\Src\main.c(244): warning:  #167-D: argument of type "char *" is incompatible with parameter of type "u8 *"
+  				Draw_Font16B(90,90,GREEN,lcdBuf);
+..\Core\Src\main.c(249): warning:  #167-D: argument of type "char *" is incompatible with parameter of type "u8 *"
+  				Draw_Font16B(90,90,RED,lcdBuf);
+..\Core\Src\main.c(252): warning:  #167-D: argument of type "char *" is incompatible with parameter of type "u8 *"
+  		Draw_Font16B(0,110,BLACK,lcdBuf);
+..\Core\Src\main.c(256): warning:  #167-D: argument of type "char *" is incompatible with parameter of type "u8 *"
+  				Draw_Font16B(80,110,RED,lcdBuf);
+..\Core\Src\main.c(261): warning:  #167-D: argument of type "char *" is incompatible with parameter of type "u8 *"
+  				Draw_Font16B(80,110,GREEN,lcdBuf);
+..\Core\Src\main.c(330): warning:  #167-D: argument of type "char *" is incompatible with parameter of type "u8 *"
+  		Draw_Font16B(0,64,RED,lcdBuf);
+..\Core\Src\main.c(332): warning:  #167-D: argument of type "char *" is incompatible with parameter of type "u8 *"
+  		Draw_Font16B(0,80,RED,lcdBuf);
+..\Core\Src\main.c(334): warning:  #167-D: argument of type "char *" is incompatible with parameter of type "u8 *"
+  		Draw_Font16B(0,96,RED,lcdBuf);
+..\Core\Src\main.c(341): warning:  #167-D: argument of type "char *" is incompatible with parameter of type "u8 *"
+  	Draw_Font16B(0,64,RED,lcdBuf);
+..\Core\Src\main.c(343): warning:  #167-D: argument of type "char *" is incompatible with parameter of type "u8 *"
+  	Draw_Font16B(0,80,RED,lcdBuf);
+..\Core\Src\main.c(345): warning:  #167-D: argument of type "char *" is incompatible with parameter of type "u8 *"
+  	Draw_Font16B(0,96,RED,lcdBuf);
+..\Core\Src\main.c: 27 warnings, 0 errors
+compiling delay.c...
+..\Middlewares\delay\delay.h(9): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\Middlewares\key\key.h(37): warning:  #1295-D: Deprecated declaration BOMA_Init - give arg types
+  void BOMA_Init();
+..\Middlewares\delay\delay.h(9): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\Middlewares\delay\delay.c: 3 warnings, 0 errors
+compiling tim.c...
+..\Middlewares\delay\delay.h(9): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\Middlewares\key\key.h(37): warning:  #1295-D: Deprecated declaration BOMA_Init - give arg types
+  void BOMA_Init();
+..\Middlewares\tim\tim.c: 2 warnings, 0 errors
+compiling key.c...
+..\Middlewares\key\key.h(37): warning:  #1295-D: Deprecated declaration BOMA_Init - give arg types
+  void BOMA_Init();
+..\Middlewares\delay\delay.h(9): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\Middlewares\delay\delay.h(9): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\Middlewares\key\key.c: 3 warnings, 0 errors
+compiling led.c...
+..\Middlewares\led\led.h(17): warning:  #1295-D: Deprecated declaration LED_init - give arg types
+  void LED_init();
+..\Middlewares\led\led.h(18): warning:  #1295-D: Deprecated declaration blinkLED - give arg types
+  void blinkLED();
+..\Middlewares\led\led.h(19): warning:  #1295-D: Deprecated declaration FAN_init - give arg types
+  void FAN_init();
+..\Middlewares\led\led.c: 3 warnings, 0 errors
+compiling iwdg.c...
+compiling i2c_bh1750.c...
+..\Middlewares\BH1750\i2c_bh1750.h(37): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\Middlewares\BH1750\i2c_bh1750.c: 1 warning, 0 errors
+compiling beep.c...
+..\Middlewares\beep\BEEP.h(19): warning:  #1295-D: Deprecated declaration BEEP_init - give arg types
+  void BEEP_init();
+..\Middlewares\beep\beep.c(24): warning:  #1-D: last line of file ends without a newline
+  }
+..\Middlewares\beep\beep.c: 2 warnings, 0 errors
+compiling bh1750.c...
+..\Middlewares\BH1750\i2c_bh1750.h(37): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\Middlewares\delay\delay.h(9): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\Middlewares\key\key.h(37): warning:  #1295-D: Deprecated declaration BOMA_Init - give arg types
+  void BOMA_Init();
+..\Middlewares\delay\delay.h(9): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\Middlewares\BH1750\bh1750.c(75): warning:  #1-D: last line of file ends without a newline
+  }
+..\Middlewares\BH1750\bh1750.c: 5 warnings, 0 errors
+compiling dht11.c...
+..\Middlewares\delay\delay.h(9): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\Middlewares\key\key.h(37): warning:  #1295-D: Deprecated declaration BOMA_Init - give arg types
+  void BOMA_Init();
+..\Middlewares\delay\delay.h(9): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\Middlewares\dht11\dht11.h(36): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\Middlewares\dht11\dht11.c: 4 warnings, 0 errors
+compiling rtc.c...
+..\Middlewares\delay\delay.h(9): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\Middlewares\key\key.h(37): warning:  #1295-D: Deprecated declaration BOMA_Init - give arg types
+  void BOMA_Init();
+..\Middlewares\RTC\rtc.c: 2 warnings, 0 errors
+compiling adc.c...
+..\Middlewares\delay\delay.h(9): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\Middlewares\key\key.h(37): warning:  #1295-D: Deprecated declaration BOMA_Init - give arg types
+  void BOMA_Init();
+..\Middlewares\delay\delay.h(9): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\Middlewares\ADC\adc.c(108): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  	*value = 51.0*temp*temp-11.0*temp+10.0;
+..\Middlewares\ADC\adc.c(108): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  	*value = 51.0*temp*temp-11.0*temp+10.0;
+..\Middlewares\ADC\adc.c: 5 warnings, 0 errors
+compiling misc.c...
+compiling stm32f4xx_cryp_des.c...
+compiling stm32f4xx_adc.c...
+compiling stm32f4xx_crc.c...
+compiling stm32f4xx_cryp_aes.c...
+compiling stm32f4xx_cryp.c...
+compiling stm32f4xx_cryp_tdes.c...
+compiling stm32f4xx_dac.c...
+compiling stm32f4xx_dbgmcu.c...
+compiling stm32f4xx_exti.c...
+compiling stm32f4xx_iwdg.c...
+compiling stm32f4xx_gpio.c...
+compiling stm32f4xx_flash.c...
+compiling stm32f4xx_dma.c...
+compiling stm32f4xx_i2c.c...
+compiling stm32f4xx_flash_ramfunc.c...
+compiling stm32f4xx_pwr.c...
+compiling stm32f4xx_spi.c...
+compiling stm32f4xx_sdio.c...
+compiling stm32f4xx_tim.c...
+compiling stm32f4xx_syscfg.c...
+compiling stm32f4xx_usart.c...
+compiling stm32f4xx_rtc.c...
+compiling stm32f4xx_rcc.c...
+compiling FONT.c...
+compiling cJSON.c...
+..\NET\cJSON\cJSON.c(55): warning:  #1293-D: assignment in condition
+        if (!(copy = (char*)cJSON_malloc(len))) return 0;
+..\NET\cJSON\cJSON.c(278): warning:  #1293-D: assignment in condition
+  	ptr=str;while ((token=*ptr) && ++len) {if (strchr("\"\\\b\f\n\r\t",token)) len++; else if (token<32) len+=5;ptr++;}
+..\NET\cJSON\cJSON.c(352): warning:  #111-D: statement is unreachable
+  	return p.buffer;
+..\NET\cJSON\cJSON.c(423): warning:  #1293-D: assignment in condition
+  		if (!(new_item=cJSON_New_Item())) return 0; 	/* memory fail */
+..\NET\cJSON\cJSON.c(535): warning:  #1293-D: assignment in condition
+  		if (!(new_item=cJSON_New_Item()))	return 0; /* memory fail */
+..\NET\cJSON\cJSON.c: 5 warnings, 0 errors
+compiling Dis_Picture.c...
+..\Middlewares\delay\delay.h(9): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\Middlewares\key\key.h(37): warning:  #1295-D: Deprecated declaration BOMA_Init - give arg types
+  void BOMA_Init();
+..\Middlewares\LCD144\Dis_Picture.c: 2 warnings, 0 errors
+compiling GBK_LibDrive.c...
+..\Middlewares\delay\delay.h(9): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\Middlewares\key\key.h(37): warning:  #1295-D: Deprecated declaration BOMA_Init - give arg types
+  void BOMA_Init();
+..\Middlewares\GBK_LibDrive\GBK_LibDrive.c: 2 warnings, 0 errors
+compiling MqttKit.c...
+compiling stm32f4xx_wwdg.c...
+compiling lcd.c...
+..\Middlewares\delay\delay.h(9): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\Middlewares\key\key.h(37): warning:  #1295-D: Deprecated declaration BOMA_Init - give arg types
+  void BOMA_Init();
+..\Middlewares\LCD144\lcd.c: 2 warnings, 0 errors
+compiling Picture.c...
+..\Middlewares\delay\delay.h(9): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\Middlewares\key\key.h(37): warning:  #1295-D: Deprecated declaration BOMA_Init - give arg types
+  void BOMA_Init();
+..\Middlewares\LCD144\Picture.c: 2 warnings, 0 errors
+compiling Text.c...
+..\Middlewares\delay\delay.h(9): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\Middlewares\key\key.h(37): warning:  #1295-D: Deprecated declaration BOMA_Init - give arg types
+  void BOMA_Init();
+..\Middlewares\LCD144\Text.c: 2 warnings, 0 errors
+compiling esp8266.c...
+..\Middlewares\delay\delay.h(9): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\Middlewares\key\key.h(37): warning:  #1295-D: Deprecated declaration BOMA_Init - give arg types
+  void BOMA_Init();
+..\Middlewares\delay\delay.h(9): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\NET\device\esp8266.c: 3 warnings, 0 errors
+compiling net_time.c...
+compiling onenet.c...
+..\Middlewares\delay\delay.h(9): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\Middlewares\key\key.h(37): warning:  #1295-D: Deprecated declaration BOMA_Init - give arg types
+  void BOMA_Init();
+..\Middlewares\delay\delay.h(9): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\Middlewares\beep\beep.h(19): warning:  #1295-D: Deprecated declaration BEEP_init - give arg types
+  void BEEP_init();
+..\NET\onenet\onenet.c: 4 warnings, 0 errors
+linking...
+Program Size: Code=27332 RO-data=8804 RW-data=148 ZI-data=2500  
+FromELF: creating hex file...
+".\Objects\LCD144C.axf" - 0 Error(s), 83 Warning(s).
+
+<h2>Software Packages used:</h2>
+
+Package Vendor: Keil
+                http://www.keil.com/pack/Keil.STM32F4xx_DFP.2.14.0.pack
+                Keil.STM32F4xx_DFP.2.14.0
+                STMicroelectronics STM32F4 Series Device Support, Drivers and Examples
+
+<h2>Collection of Component include folders:</h2>
+  .\RTE\_STM32F4x1
+  C:\Keil_v5\ARM\PACK\Keil\STM32F4xx_DFP\2.14.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include
+
+<h2>Collection of Component Files used:</h2>
+Build Time Elapsed:  00:00:13
+</pre>
+</body>
+</html>
